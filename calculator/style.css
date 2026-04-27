@@ -1,0 +1,38 @@
+*{
+    margin : 0px;
+    padding : 0px;
+}
+body {
+    background-color: rgb(50, 18, 80);
+}
+
+#box {
+    border : 1px solid rgb(128, 125, 212);
+    border-radius: 5px;
+    margin-top : 18%;
+    margin-left : 38%;
+    height : 323px;
+    width : 18%;
+}
+#num-area {
+    border : 1px solid rgb(128, 125, 212);
+    border-radius: 5px;
+    margin-bottom: 1px;
+    width : 99%;
+    height : 30px;
+    background-color: rgb(58, 144, 144);
+    font-size: larger;
+}
+
+button {
+    padding : 1px;
+    background-color: rgb(251, 119, 119);
+    height : 50px;
+    width : 91px;
+}
+
+#calc {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}

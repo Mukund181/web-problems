@@ -1,0 +1,88 @@
+*{
+    margin : 0px;
+    padding : 0px;
+}
+
+body {
+    background : linear-gradient(to right,rgb(203, 203, 221),rgb(197, 197, 225));
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#nav-bar {
+    display : flex;
+    flex-direction: row;
+    padding : 15px;
+    gap : 50px;
+    padding-left : 20%;
+    background-color: rgb(235, 144, 105);
+}
+a {
+    text-decoration: none;
+    color : rgb(49, 8, 17);
+    font-size: larger;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#container {
+    display : flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap : 80px;
+    padding-top : 3%;
+    padding-left: 10%;
+    padding-right : 1%;
+}
+#weather-line,#weather-bar,#weather-pie {
+    border : 1px solid rgb(96, 91, 91);
+    padding : 5%;
+    font-size: large;
+    text-decoration: underline;
+    color : rgb(96, 22, 22);
+    text-align: center;
+    background-color: rgb(229, 233, 236);
+    height : 800px;
+    width : 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#pg-title {
+    position : relative;
+    color:rgb(10, 53, 23);
+    left : 42%;
+    margin-top: 3%;
+    text-decoration: underline;
+}
+
+canvas {
+    margin-top: 20px;
+}
+
+#distribution {
+    height : 50%;
+}
+
+#dropdown {
+    display: none;
+}
+#menu {
+    position: relative;
+}
+#menu:hover #dropdown{
+ display : flex;
+ position : absolute;
+ flex-direction: column;
+ background-color: rgb(243, 201, 183); 
+ width : 150px;
+ gap : 20px;
+ top: 100%;
+ padding-top : 20px;
+ padding : 10px;
+ font-size: large;
+ text-decoration: underline;
+}
+#menu:hover{
+    text-decoration: underline;
+}

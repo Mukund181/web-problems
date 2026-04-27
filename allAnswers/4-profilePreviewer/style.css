@@ -1,0 +1,62 @@
+*{
+    margin : 0px;
+    padding : 0px;
+}
+body {
+    background-color: rgb(230, 230, 250);
+}
+#container {
+    display: flex;
+    flex-direction: row;
+    gap : 50px;
+    justify-content: center;
+    margin-top: 50px;
+}
+#form-box {
+    background-color: rgb(200, 170, 228);
+    padding : 20px;
+    border-radius: 5px;
+    width : 300px;
+    display: flex;
+    flex-direction: column;
+    gap : 5px;
+}
+#form-box h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 10px;
+}
+input, textarea {
+    padding : 5px;
+    margin-bottom: 5px;
+}
+#preview-box {
+    width : 300px;
+}
+#preview-box h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 10px;
+}
+#profile-card {
+    background-color: white;
+    border-radius: 5px;
+    padding : 20px;
+    text-align: center;
+    border : 1px solid rgb(180,180,200);
+}
+#profile-header {
+    height : 60px;
+    background-color: rgb(65, 184, 184);
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+#prevName {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 5px;
+}
+#prevEmail {
+    color : gray;
+    margin-bottom: 10px;
+}
+#prevBio {
+    font-style: italic;
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery with Filter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Image Gallery</h2>
+    <div id="filter-box">
+        <button class="filter-btn" data-cat="all">All</button>
+        <button class="filter-btn" data-cat="nature">Nature</button>
+        <button class="filter-btn" data-cat="city">City</button>
+        <button class="filter-btn" data-cat="food">Food</button>
+    </div>
+    <div id="gallery">
+        <div class="img-card" data-cat="nature">
+            <img src="https://picsum.photos/250/180?random=10" alt="Nature 1">
+            <p>Nature 1</p>
+        </div>
+        <div class="img-card" data-cat="city">
+            <img src="https://picsum.photos/250/180?random=11" alt="City 1">
+            <p>City 1</p>
+        </div>
+        <div class="img-card" data-cat="food">
+            <img src="https://picsum.photos/250/180?random=12" alt="Food 1">
+            <p>Food 1</p>
+        </div>
+        <div class="img-card" data-cat="nature">
+            <img src="https://picsum.photos/250/180?random=13" alt="Nature 2">
+            <p>Nature 2</p>
+        </div>
+        <div class="img-card" data-cat="city">
+            <img src="https://picsum.photos/250/180?random=14" alt="City 2">
+            <p>City 2</p>
+        </div>
+        <div class="img-card" data-cat="food">
+            <img src="https://picsum.photos/250/180?random=15" alt="Food 2">
+            <p>Food 2</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

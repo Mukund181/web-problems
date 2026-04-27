@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Performance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Student Performance Dashboard</h2>
+    <div id="charts">
+        <div class="chart-box">
+            <h3>Subject-wise Marks (Bar)</h3>
+            <canvas id="marksChart"></canvas>
+        </div>
+        <div class="chart-box">
+            <h3>Attendance (Doughnut)</h3>
+            <canvas id="attendanceChart"></canvas>
+        </div>
+        <div class="chart-box">
+            <h3>Semester Progress (Line)</h3>
+            <canvas id="progressChart"></canvas>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

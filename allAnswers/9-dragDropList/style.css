@@ -1,0 +1,33 @@
+*{
+    margin : 0px;
+    padding : 0px;
+}
+body {
+    background-color: rgb(230, 230, 250);
+}
+h2 {
+    text-align: center;
+    margin-top: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#list {
+    list-style: none;
+    margin: auto;
+    margin-top: 30px;
+    width : 300px;
+}
+.item {
+    background-color: rgb(154, 204, 248);
+    padding : 15px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    cursor: grab;
+    font-family: Arial, Helvetica, sans-serif;
+    border : 1px solid rgb(100,100,200);
+}
+.item:active {
+    cursor: grabbing;
+}
+.item.dragging {
+    opacity: 0.5;
+}

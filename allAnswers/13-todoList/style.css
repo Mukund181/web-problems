@@ -1,0 +1,51 @@
+*{
+    margin : 0px;
+    padding : 0px;
+}
+body {
+    background-color: aquamarine;
+}
+h2 {
+    text-align: center;
+    margin-top: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#box {
+    text-align: center;
+    margin-top: 20px;
+}
+#taskInput {
+    padding : 8px;
+    width : 250px;
+}
+#addBtn {
+    padding : 8px 15px;
+    background-color: rgb(65, 184, 184);
+    border : 1px solid black;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#taskList {
+    list-style: none;
+    margin: auto;
+    margin-top: 20px;
+    width : 40%;
+}
+.task-item {
+    background-color: bisque;
+    padding : 10px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.del-btn {
+    padding : 3px 8px;
+    background-color: rgb(253, 100, 100);
+    border : none;
+    border-radius: 3px;
+    cursor: pointer;
+    color: white;
+}

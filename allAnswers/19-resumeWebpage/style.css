@@ -1,0 +1,56 @@
+*{
+    margin : 0px;
+    padding : 0px;
+}
+body {
+    background-color: rgb(230, 230, 250);
+}
+#resume {
+    margin: auto;
+    margin-top: 30px;
+    width : 60%;
+    background-color: white;
+    padding : 30px;
+    border-radius: 5px;
+    border : 1px solid rgb(180,180,200);
+}
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color : rgb(50, 50, 120);
+}
+#subtitle {
+    text-align: center;
+    color : gray;
+    margin-bottom: 20px;
+}
+.section {
+    margin-bottom: 15px;
+}
+.section h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    border-bottom: 2px solid rgb(65, 184, 184);
+    padding-bottom: 5px;
+    margin-bottom: 8px;
+    color : rgb(50, 50, 120);
+}
+.section p, .section li {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+ul {
+    padding-left: 20px;
+}
+#edu-table {
+    border-collapse: collapse;
+    width : 100%;
+}
+#edu-table th, #edu-table td {
+    border : 1px solid black;
+    padding : 8px;
+    text-align: center;
+}
+#edu-table th {
+    background-color: rgb(65, 184, 184);
+    color : white;
+}

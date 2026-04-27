@@ -1,0 +1,96 @@
+*{
+    margin : 0px;
+    padding : 0px;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+#nav-bar {
+    background-color: rgb(50, 50, 120);
+    color : white;
+    padding : 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top : 0;
+}
+#nav-links a {
+    color : white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+#nav-links a:hover {
+    text-decoration: underline;
+}
+section {
+    padding : 40px 10%;
+}
+#about {
+    background-color: rgb(230, 230, 250);
+}
+#about h2 {
+    color : rgb(50, 50, 120);
+    margin-bottom: 10px;
+}
+#about p {
+    line-height: 1.6;
+    font-size: 16px;
+}
+#skills {
+    background-color: white;
+}
+#skills h2 {
+    color : rgb(50, 50, 120);
+    margin-bottom: 15px;
+}
+#skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap : 10px;
+}
+.skill-item {
+    background-color: rgb(65, 184, 184);
+    color : white;
+    padding : 8px 20px;
+    border-radius: 20px;
+}
+#projects {
+    background-color: rgb(230, 230, 250);
+}
+#projects h2 {
+    color : rgb(50, 50, 120);
+    margin-bottom: 15px;
+}
+#projects-list {
+    display: flex;
+    gap : 20px;
+    flex-wrap: wrap;
+}
+.project-card {
+    background-color: white;
+    padding : 20px;
+    border-radius: 5px;
+    width : 250px;
+    border : 1px solid rgb(180,180,200);
+}
+.project-card h3 {
+    color : rgb(50, 50, 120);
+    margin-bottom: 8px;
+}
+#contact {
+    background-color: white;
+}
+#contact h2 {
+    color : rgb(50, 50, 120);
+    margin-bottom: 10px;
+}
+#contact p {
+    line-height: 1.8;
+}
+footer {
+    background-color: rgb(50, 50, 120);
+    color : white;
+    text-align: center;
+    padding : 15px;
+}

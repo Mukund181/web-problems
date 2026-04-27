@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Charts</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav id="nav-bar">
+        <div id="menu"><a id="menu-head" href="index.html">Menu</a>
+            <div id="dropdown">
+            <a href="index.html">Weather</a>
+            <hr>
+            <a href="attendance.html">Attendance</a>
+            <hr>
+            <a href="performance.html">Performance</a>
+            <hr>
+            <a href="dept.html">Department</a>
+           </div>
+            </div>
+            <a href="index.html">Weather</a>
+            <a href="attendance.html">Attendance</a>
+            <a href="performance.html">Performance</a>
+            <a href="dept.html">Department</a>
+        </nav>
+    </header>
+    <main>
+        <h1 id="pg-title">Weather Dashboard</h1>
+        <div id="container">
+            <div id="weather-line">
+                <h3>Temperature (Line Chart)</h3>
+                <canvas id="temp"></canvas>
+            </div>
+            <div id="weather-bar">
+                <h3>Rainfall (Bar Chart)</h3>
+                <canvas id="rain"></canvas>
+            </div>
+            <div id="weather-pie">
+                <h3>Weekly Weather Distribution(Pie chart)</h3>
+                <canvas id="distribution"></canvas>
+            </div>
+        </div>
+    </main>
+    <script src="chart.umd.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

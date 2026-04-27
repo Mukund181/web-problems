@@ -1,0 +1,43 @@
+*{
+    margin : 0px;
+    padding : 0px;
+}
+body {
+    background-color: white;
+    color : black;
+}
+body.dark {
+    background-color: rgb(34, 32, 32);
+    color : white;
+}
+#nav-bar {
+    background-color: aquamarine;
+    padding : 10px 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+body.dark #nav-bar {
+    background-color: rgb(50, 50, 70);
+}
+#togglebtn {
+    padding : 5px 15px;
+    cursor : pointer;
+    border: 1px solid black;
+    border-radius: 8px;
+    background-color: rgb(181, 233, 233);
+}
+body.dark #togglebtn {
+    background-color: rgb(80, 80, 100);
+    color : white;
+    border-color: gray;
+}
+main {
+    margin-top: 50px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+main p {
+    margin-top: 15px;
+}

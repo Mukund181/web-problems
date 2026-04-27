@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Previewer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <div id="form-box">
+            <h3>Enter Details</h3>
+            <label>Name :</label>
+            <input type="text" id="nameInput" placeholder="Your name">
+            <label>Email :</label>
+            <input type="email" id="emailInput" placeholder="Your email">
+            <label>Bio :</label>
+            <textarea id="bioInput" placeholder="Short bio"></textarea>
+            <label>Profile Color :</label>
+            <input type="color" id="colorInput" value="#41b8b8">
+        </div>
+        <div id="preview-box">
+            <h3>Profile Preview</h3>
+            <div id="profile-card">
+                <div id="profile-header"></div>
+                <h2 id="prevName">Your Name</h2>
+                <p id="prevEmail">your@email.com</p>
+                <p id="prevBio">Your bio here...</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

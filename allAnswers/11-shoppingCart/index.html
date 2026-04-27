@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Shopping Cart</h2>
+    <div id="pg">
+        <div id="display-items">
+            <h3>Products</h3>
+            <ol id="item-list">
+                <li>Milk-250ml<br>17 Rs <button class="add-btn" data-name="Milk-250ml" data-price="17">+</button></li>
+                <li>Bread-400g<br>50 Rs <button class="add-btn" data-name="Bread-400g" data-price="50">+</button></li>
+                <li>Chicken-500gm<br>120 Rs <button class="add-btn" data-name="Chicken-500gm" data-price="120">+</button></li>
+                <li>Eggs-6pcs<br>48 Rs <button class="add-btn" data-name="Eggs-6pcs" data-price="48">+</button></li>
+            </ol>
+        </div>
+        <div id="add-items">
+            <h3>Your Cart</h3>
+            <ol id="order-list"></ol>
+            <h3 id="total">Total : ₹0</h3>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+*{
+    margin : 0px;
+    padding : 0px;
+}
+body {
+    background: linear-gradient(to right, rgb(103, 47, 155),rgb(209, 98, 209));
+}
+#box {
+    background-color: rgb(112, 227, 156);
+    border : 1px solid rgba(34, 29, 88, 0.612);
+    border-radius: 5px;
+    margin-top : 15%;
+    margin-left : 35%;
+    width : 300px;
+    padding : 20px;
+    text-align: center;
+}
+h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 15px;
+}
+#display {
+    font-size: 36px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 15px;
+    background-color: rgb(58, 144, 144);
+    color : white;
+    padding : 10px;
+    border-radius: 5px;
+}
+#buttons {
+    display: flex;
+    gap : 10px;
+    justify-content: center;
+}
+button {
+    padding : 8px 20px;
+    background-color: rgb(65, 184, 184);
+    border : 1px solid black;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+button:hover {
+    background-color: rgb(40, 140, 140);
+    color : white;
+}

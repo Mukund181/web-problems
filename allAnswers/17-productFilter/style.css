@@ -1,0 +1,51 @@
+*{
+    margin : 0px;
+    padding : 0px;
+}
+body {
+    background-color: aquamarine;
+}
+h2 {
+    text-align: center;
+    margin-top: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#filter-box {
+    text-align: center;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap : 10px;
+}
+.filter-btn {
+    padding : 8px 15px;
+    background-color: rgb(65, 184, 184);
+    border : 1px solid black;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.filter-btn:hover {
+    background-color: rgb(40, 140, 140);
+    color : white;
+}
+#products {
+    display: flex;
+    flex-wrap: wrap;
+    gap : 15px;
+    justify-content: center;
+    margin-top: 30px;
+}
+.product-card {
+    background-color: bisque;
+    padding : 15px;
+    border-radius: 5px;
+    width : 180px;
+    text-align: center;
+    border : 1px solid rgb(180,150,100);
+}
+.product-card h3 {
+    font-family: Arial, Helvetica, sans-serif;
+}
+.product-card p {
+    color : gray;
+}

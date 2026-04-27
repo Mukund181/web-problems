@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Toggle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Choose Your Plan</h2>
+    <div id="toggle-box">
+        <span>Monthly</span>
+        <button id="togglebtn">Monthly</button>
+        <span>Yearly</span>
+    </div>
+    <div id="plans">
+        <div class="card">
+            <h3>Basic</h3>
+            <p class="price" data-monthly="199" data-yearly="1999">₹199/mo</p>
+            <ul>
+                <li>5 Projects</li>
+                <li>Basic Support</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Pro</h3>
+            <p class="price" data-monthly="499" data-yearly="4999">₹499/mo</p>
+            <ul>
+                <li>20 Projects</li>
+                <li>Priority Support</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Enterprise</h3>
+            <p class="price" data-monthly="999" data-yearly="9999">₹999/mo</p>
+            <ul>
+                <li>Unlimited Projects</li>
+                <li>24/7 Support</li>
+            </ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
