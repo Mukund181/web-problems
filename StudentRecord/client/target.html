@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event-X Registeration Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 id="heading">EVENT-X REGISTERATION PORTAL</h1>
+    <div id="container">
+        <div id="submit-msg">
+        <h3>Thank You For Submitting The form</h3>
+        <p>Try contacting owner if you think there is a mistake.</p>
+        <p id="details">Recieved Data : </p>
+        </div>
+    </div>
+    <script>
+        const data=JSON.parse(window.localStorage.getItem("data"));
+        document.getElementById("details").innerText+="\nName : "+data.name+"\nPRN : "+data.id+"\nCGPA : "+data.cgpa;
+    </script>
+</body>
+</html>

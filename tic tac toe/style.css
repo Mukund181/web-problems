@@ -1,0 +1,115 @@
+*{
+    margin : 0px;
+    padding : 0px;
+}
+
+body {
+    background: linear-gradient(to right, rgb(103, 47, 155),rgb(209, 98, 209));
+}
+
+main {
+    background-color: rgb(112, 227, 156);
+    border : 1px solid rgba(34, 29, 88, 0.612);
+    border-radius : 5px;
+    margin-top : 10%;
+    margin-left : 35%;
+    height : 40%;
+    width : 30%;
+    padding : 10px;
+    display :flex;
+    flex-direction: column;
+    gap : 5px;
+    align-items: center;
+    justify-content: center;
+    color : rgb(52, 36, 12);
+}
+
+#start {
+    color :rgb(52, 36, 12);
+    background-color: rgb(65, 184, 184);
+    padding :2px;
+    border-radius: 5px;
+    width : 30%;
+    height : 10%;
+    font-size : larger;
+}
+#start:hover{
+   background-color: rgb(12, 61, 61);
+   color : rgb(174, 144, 144);
+   margin-bottom : 5px;
+   transition-property: all;
+   transition-duration: 2s;
+   transition-delay: 100ms;
+   transform: translate(2px,2px) scale(1.1,1.1);
+}
+#start:active{
+    background-color: rgb(164, 168, 168);
+}
+#grid {
+    display: grid;
+    grid-template-columns: 100px 100px 100px;
+    grid-template-rows: 100px 100px 100px;
+}
+#grid button {
+    background-color: rgb(115, 115, 204);
+    font-size: 200%;
+}
+#ip1 {
+   grid-column: 1/2;
+   grid-row: 1/2;
+}
+#ip2 {
+   grid-column: 1/2;
+   grid-row: 2/3;
+}
+#ip3 {
+   grid-column: 1/2;
+   grid-row: 3/4;
+}
+#ip4 {
+   grid-column: 2/3;
+   grid-row: 1/2;
+}
+#ip5 {
+   grid-column: 2/3;
+   grid-row: 2/3;
+}
+#ip6 {
+   grid-column: 2/3;
+   grid-row: 3/4;
+}
+#ip7 {
+   grid-column: 3/4;
+   grid-row: 1/2;
+}
+#ip8 {
+   grid-column: 3/4;
+   grid-row: 2/3;
+}
+#ip9 {
+   grid-column: 3/4;
+   grid-row: 3/4;
+}
+
+#heading {
+    position: relative;
+    top : 100px;
+    left : 45%;
+    font-family: Arial, Helvetica, sans-serif;
+    color : rgb(150, 87, 28);
+    background-color: rgb(238, 238, 207);
+    display: inline-block;
+    padding : 8px;
+    border-radius: 5px;
+    animation-name: anime;
+    animation-duration: 4s;
+}
+
+@keyframes anime {
+    from {
+        left : 0%
+    }
+    to {
+        left : 45%
+    }
+}

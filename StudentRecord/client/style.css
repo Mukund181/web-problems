@@ -1,0 +1,50 @@
+*{
+    margin : 0px;
+    padding : 0px;
+}
+
+body {
+    background: linear-gradient(to right,rgb(135, 133, 133),rgb(192, 180, 182));
+}
+#container {
+    border : 1px solid rgb(83, 36, 36);
+    border-radius: 5px;
+    margin-top : 10%;
+    margin-left : 30%;
+    height : 400px;
+    width : 40%;
+    background-color: rgb(205, 154, 154);
+}
+#heading {
+    position: relative;
+    color :rgb(33, 85, 103);
+    font-family: Arial, Helvetica, sans-serif;
+    top : 100px;
+    left : 35%;
+}
+
+#reg-form {
+    display : flex;
+    flex-direction: column;
+    padding : 10px;
+    gap : 10px;
+}
+
+input {
+    padding : 2px;
+    background-color: rgb(216, 233, 233);
+    border : 1px solid rgb(211, 133, 133);
+}
+
+#form-submit {
+    height : 30px;
+    margin-top : 10px;
+    background-color: antiquewhite;
+}
+
+#submit-msg {
+    margin-top: 20%;
+    margin-left : 3%;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>TASK MANAGER</h1>
+    <div id="container">
+        <div id="enter-task">
+            <label for="task-name"><h2>Enter Task : </h2></label>
+            <input type="text" id="task-name" name="task-name" required>
+            <label for="deadline"><h2>Enter Deadline : </h2></label>
+            <input type="time" id="deadline" name="deadline">
+            <button id="add-task">Add Task</button>
+        </div>
+        <div id="display-task">
+            <h2>Your Tasks : </h2>
+            <ol id="task-list">
+              
+            </ol>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
